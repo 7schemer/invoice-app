@@ -1,0 +1,597 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f3f4f6;
+  font-family: "Malgun Gothic", sans-serif;
+}
+
+.app {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.top-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.section-box {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+}
+
+.section-box input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.edit-table,
+.paper-items {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.edit-table th,
+.edit-table td,
+.paper-items th,
+.paper-items td {
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+.real-paper {
+  width: 210mm;
+  min-height: 297mm;
+  background: white;
+  margin: 0 auto;
+  padding: 20mm;
+}
+
+.paper-title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.preview-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.right {
+  text-align: right;
+}
+
+.totals-box {
+  margin-top: 20px;
+  text-align: right;
+  line-height: 2;
+  font-weight: bold;
+}
+
+
+
+
+
+.paper {
+  width: 210mm;
+  min-height: 297mm;
+
+  background: white;
+
+  margin: 0 auto;
+
+  padding: 10mm;
+
+  border: 2px solid #000;
+
+  color: black;
+}
+
+.paper-title {
+  text-align: center;
+
+  font-size: 22px;
+
+  font-weight: bold;
+
+  border-bottom: 1px solid black;
+
+  padding-bottom: 10px;
+
+  margin-bottom: 0;
+}
+
+.paper-top {
+  display: flex;
+
+  border-bottom: 1px solid black;
+}
+
+.paper-top-left {
+  width: 42%;
+
+  border-right: 1px solid black;
+
+  min-height: 170px;
+
+  padding: 14px;
+}
+
+.paper-date {
+  font-size: 14px;
+
+  margin-bottom: 20px;
+}
+
+.paper-customer-name {
+  font-size: 28px;
+
+  text-align: center;
+
+  margin-top: 20px;
+
+  margin-bottom: 40px;
+}
+
+.paper-message {
+  font-size: 18px;
+
+  margin-top: 40px;
+}
+
+.paper-top-right {
+  width: 58%;
+}
+
+.supplier-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.supplier-table th,
+.supplier-table td {
+  border: 1px solid black;
+
+  padding: 8px;
+
+  font-size: 13px;
+}
+
+.supplier-table th {
+  background: #f8f8f8;
+}
+
+.total-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.total-table th,
+.total-table td {
+  border: 1px solid black;
+
+  padding: 10px;
+}
+
+.total-table th {
+  width: 100px;
+
+  background: #f8f8f8;
+}
+
+.total-table td {
+  font-size: 24px;
+
+  font-weight: bold;
+}
+
+.items-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.items-table th,
+.items-table td {
+  border: 1px solid black;
+
+  padding: 6px;
+
+  height: 34px;
+
+  font-size: 13px;
+}
+
+.items-table th {
+  background: #f8f8f8;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}
+
+.empty-row td {
+  height: 34px;
+}
+
+.paper-bottom {
+  margin-top: 20px;
+
+  padding: 10px;
+}
+
+.paper-note {
+  margin-bottom: 40px;
+
+  font-size: 14px;
+}
+
+.paper-bank {
+  font-size: 18px;
+
+  font-weight: bold;
+}
+
+
+.invoice-paper {
+
+  width: 210mm;
+  min-height: 297mm;
+
+  background: white;
+
+  margin: 0 auto;
+
+  padding: 10mm;
+}
+
+.invoice-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+
+  border: 2px solid black;
+}
+
+.invoice-table td,
+.invoice-table th {
+
+  border: 1px solid black;
+
+  padding: 4px;
+
+  font-size: 13px;
+
+  vertical-align: middle;
+}
+
+.title-cell {
+
+  height: 50px;
+
+  font-size: 28px !important;
+
+  font-weight: bold;
+
+  text-align: center;
+}
+
+.top-left-cell {
+
+  vertical-align: top !important;
+
+  padding: 14px !important;
+
+  height: 160px;
+}
+
+.date-text {
+
+  font-size: 15px;
+
+  margin-bottom: 20px;
+}
+
+.customer-name {
+
+  font-size: 30px;
+
+  text-align: center;
+
+  margin-top: 10px;
+
+  margin-bottom: 40px;
+}
+
+.message-text {
+
+  font-size: 22px;
+}
+
+.supplier-title {
+
+  text-align: center;
+
+  font-weight: bold;
+
+  font-size: 18px;
+}
+
+.mini-title {
+
+  width: 70px;
+
+  background: #f5f5f5;
+
+  text-align: center;
+}
+
+.sum-title {
+
+  width: 100px;
+
+  background: #f5f5f5;
+
+  text-align: center;
+}
+
+.sum-value {
+
+  font-size: 30px;
+
+  font-weight: bold;
+
+  padding-left: 20px !important;
+}
+
+.item-header th {
+
+  background: #f5f5f5;
+
+  text-align: center;
+
+  height: 40px;
+}
+
+.item-row td {
+
+  height: 38px;
+}
+
+.empty-row td {
+
+  height: 38px;
+}
+
+.center {
+
+  text-align: center;
+}
+
+.right {
+
+  text-align: right;
+}
+
+.bottom-cell {
+
+  height: 140px;
+
+  vertical-align: top;
+
+  padding: 12px !important;
+}
+
+.bottom-note {
+
+  margin-bottom: 50px;
+
+  font-size: 15px;
+}
+
+.bank-text {
+
+  font-size: 26px;
+
+  font-weight: bold;
+}
+
+
+.paper-wrap {
+
+  width: 210mm;
+  min-height: 297mm;
+
+  background: white;
+
+  margin: 0 auto;
+
+  padding: 12mm;
+}
+
+.statement-table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+
+  border: 2px solid black;
+}
+
+.statement-table td {
+
+  border: 1px solid black;
+
+  font-size: 13px;
+
+  padding: 3px;
+
+  vertical-align: middle;
+}
+
+.title-row {
+
+  height: 44px;
+
+  text-align: center;
+
+  font-size: 28px !important;
+
+  font-weight: bold;
+}
+
+.left-top-area {
+
+  height: 140px;
+
+  vertical-align: top !important;
+
+  padding: 10px !important;
+}
+
+.date-area {
+
+  font-size: 14px;
+
+  margin-bottom: 10px;
+}
+
+.receiver-area {
+
+  text-align: center;
+
+  font-size: 18px;
+
+  margin-top: 10px;
+
+  margin-bottom: 45px;
+}
+
+.message-area {
+
+  font-size: 17px;
+
+  margin-top: 30px;
+}
+
+.supplier-main-title {
+
+  text-align: center;
+
+  font-size: 16px;
+
+  font-weight: bold;
+}
+
+.small-title {
+
+  width: 60px;
+
+  text-align: center;
+
+  background: #f7f7f7;
+}
+
+.content-cell {
+
+  padding-left: 8px !important;
+}
+
+.sum-label {
+
+  width: 70px;
+
+  text-align: center;
+
+  background: #f7f7f7;
+
+  font-weight: bold;
+}
+
+.sum-cell {
+
+  height: 38px;
+
+  font-size: 18px !important;
+
+  font-weight: bold;
+
+  padding-left: 20px !important;
+}
+
+.item-header-row td {
+
+  text-align: center;
+
+  background: #f7f7f7;
+
+  height: 36px;
+
+  font-weight: bold;
+}
+
+.item-row td {
+
+  height: 28px;
+}
+
+.empty-line td {
+
+  height: 28px;
+}
+
+.center {
+
+  text-align: center;
+}
+
+.right {
+
+  text-align: right;
+
+  padding-right: 10px !important;
+}
+
+.bottom-area {
+
+  height: 140px;
+
+  vertical-align: top !important;
+
+  padding: 10px !important;
+}
+
+.note-text {
+
+  font-size: 14px;
+
+  margin-bottom: 55px;
+}
+
+.bank-area {
+
+  font-size: 18px;
+
+  font-weight: bold;
+}
+
